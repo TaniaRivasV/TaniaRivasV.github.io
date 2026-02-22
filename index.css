@@ -1,0 +1,191 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Clase para ocultar secciones */
+.hidden {
+    display: none;
+}
+
+/* =========================
+   LOGIN
+========================= */
+
+.login-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    background: white;
+    padding: 40px;
+    width: 100%;
+    max-width: 380px;
+    border-radius: 12px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.login-header h1 {
+    margin-bottom: 10px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #5a67d8;
+}
+
+/* =========================
+   BLOG / DASHBOARD
+========================= */
+
+.blog-container {
+    min-height: 100vh;
+    background: #f4f6fb;
+}
+
+.blog-header {
+    background: white;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.blog-content {
+    padding: 2rem;
+}
+
+.cities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.city-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.city-card:hover {
+    transform: translateY(-5px);
+}
+
+.city-image {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.city-info {
+    padding: 1rem;
+}
+
+.city-info h2 {
+    margin-bottom: 5px;
+}
+
+.city-country {
+    font-weight: bold;
+    color: #667eea;
+    margin-bottom: 10px;
+}
+
+.logout-container {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.btn-logout {
+    padding: 10px 25px;
+    background: #333;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-logout:hover {
+    background: #111;
+}
+
+
+.city-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.blog-header {
+    position: relative;   
+    padding: 20px 40px;
+    text-align: center;  
+}
+
+.blog-header h1 {
+    margin: 0;
+}
+
+.blog-subtitle {
+    margin: 5px 0 0 0;
+    font-size: 16px;
+    color: #666;
+    font-weight: 400;
+}
+
+.btn-logout {
+    position: absolute;
+    right: 40px;         
+    top: 50%;
+    transform: translateY(-50%); 
+    
+    padding: 8px 15px;
+    background-color: #e74c3c;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
